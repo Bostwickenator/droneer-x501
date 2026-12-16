@@ -2,10 +2,6 @@
 
 This guide documents every step, configuration choice, firmware migration adjustment, and hardware fix used to upgrade a **Droneer X501** (`DRONEERH743DUAL` / `H743_DUAL_(V1)` flight controller + `BL32-65A` 4-in-1 ESC) from its factory **Betaflight `4.5.3`** configuration to **Betaflight `2026.6.2`** while preserving Droneer's stock tune, rates, filters, LEDs, ESC telemetry, failsafe/GPS Rescue, AUX modes, and HD OSD layout as faithfully as possible.
 
-> **Repository Branch Layout**
-> - **`main`** holds this clean **Droneer stock reference setup on `2026.6.2`** ([`config/diff_all.txt`](../config/diff_all.txt) / [`config/dump_all.txt`](../config/dump_all.txt)), plus the original factory `4.5.3` snapshot in the initial Git commit (`495e073`).
-> - Personal overrides (custom switch mappings, custom HD OSD layouts, `trust_mag`, etc.) live on separate feature branches (e.g. `alex-setup`) branched off `main`, so anyone can reuse `main` as a clean `2026.6.2` factory-equivalent starting point.
-
 For deep-dive board pinouts and photos, see [hardware/README.md](../hardware/README.md) ([H743 Dual FC](../hardware/h743-dual-fc/README.md) & [BL32 65A ESC](../hardware/bl32-65a-esc/README.md)). For the standalone GPS/compass wiring & `I2C2` troubleshooting sheet, see [droneer-h743-dual-gps-compass-guide.md](droneer-h743-dual-gps-compass-guide.md).
 
 ---
